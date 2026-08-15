@@ -73,7 +73,3 @@ Real-time currency converter using HTML, CSS & JavaScript with live exchange-rat
   <img src="https://img.shields.io/github/followers/typiqonline200-tech?label=Followers&style=for-the-badge&color=blue" alt="followers" />
   <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/typiqonline200-tech&label=Public%20Repos&query=%24.public_repos&style=for-the-badge&color=success" alt="repos" />
 </p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=typiqonline200-tech&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats" width="450" />
-</p>
